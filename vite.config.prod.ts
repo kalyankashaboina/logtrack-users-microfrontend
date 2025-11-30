@@ -18,7 +18,7 @@ export default mergeConfig(
       })
     ],
 
-    base: '/users/',
+    base: '/',
 
     define: {
       __DEV__: false,
