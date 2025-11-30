@@ -1,0 +1,24 @@
+node_modules
+dist
+build
+coverage
+*.log
+*.lock
+
+# Assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Vite & caches
+.vite
+vite.config.js.timestamp*
+
+# Editor settings
+.idea
+.vscode
+
+# Output
+*.min.js
